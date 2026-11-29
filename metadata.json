@@ -1,0 +1,6 @@
+{
+  "name": "Megaflood — Gráfica Online & Gestão",
+  "description": "Plataforma completa de gráfica online com calculadora por tabela CSV Futura, painel administrativo em tempo real, CRM WhatsApp via Evolution API, lembretes recorrentes e pontos de fidelidade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
